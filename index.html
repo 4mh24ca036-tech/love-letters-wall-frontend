@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love Letters Wall 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="./public/song.mp3" type="audio/mp3" />
+  </audio>
+
+  <div class="container">
+    <h1>💖 Love Letters Wall 💖</h1>
+    <img src="./public/photo.jpg" alt="Memory Photo" class="photo" />
+
+    <form id="messageForm">
+      <input type="text" id="name" name="name" placeholder="Your name" required />
+      <textarea id="message" name="message" placeholder="Write your love letter..." required></textarea>
+      <button type="submit">Send 💌</button>
+    </form>
+
+    <div id="messagesContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
